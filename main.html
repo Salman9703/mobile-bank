@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-slate-800">
+    <section class="max-w-md min-h-screen mx-auto py-6 bg-gray-200">
+        <header>
+            <nav class="flex justify-around items-center">
+                <img class="w-16" src="assets/Group.png" alt="">
+                <div class="">
+                    <h1 class="text-3xl font-bold">$ <span id="main-tk">45000</span></h1>
+                    <p class="border rounded px-2">Available Balance</p>
+                </div>
+                <button class="btn">Logout</button>
+            </nav>
+
+            <hr class="mt-3">
+            <section>
+
+                <h1 class="text-2xl font-bold mb-2 mt-2 px-1">Welcome to Payoo!</h1>
+
+                <p class="px-1">Enjoy easy and convenient financial services with us. Cashout cherge is low and</p>
+                <div class=" grid grid-cols-3 gap-3 px-4 mt-5">
+                    <div id="addmoney-box" class="border rounded-md py-2">
+                        <img class="w-8 mx-auto" src="assets/wallet1.png" alt="">
+                        <h2 class="font-bold text-center">Add Money</h2>
+                    </div>
+                    <div class="border rounded-md py-2">
+                        <img class="w-8 mx-auto" src="assets/wallet1.png" alt="">
+                        <h2 class="font-bold text-center">Send money</h2>
+                    </div>
+                    <div id="cashout-box" class="border rounded-md py-2">
+                        <img class="w-8 mx-auto" src="assets/wallet1.png" alt="">
+                        <h2 class="font-bold text-center">Cash out</h2>
+                    </div>
+                    <div class="border rounded-md py-2">
+                        <img class="w-8 mx-auto" src="assets/wallet1.png" alt="">
+                        <h2 class="font-bold text-center">Payment</h2>
+                    </div>
+                    <div class="border rounded-md py-2">
+                        <img class="w-8 mx-auto" src="assets/wallet1.png" alt="">
+                        <h2 class="font-bold text-center">Bill Pay</h2>
+                    </div>
+                    <div class="border rounded-md py-2">
+                        <img class="w-8 mx-auto" src="assets/wallet1.png" alt="">
+                        <h2 class="font-bold text-center">ha ha mama</h2>
+                    </div>
+                </div>
+            </section>
+
+
+            <section id="addmoney">
+                <h1>Add Money</h1>
+                <div class="">
+                    <div class="hero-content flex-col lg:flex-row-reverse">
+                        <div class="card  w-full max-w-sm shrink-0 shadow-2xl">
+                            <form  class="card-body" id="form">
+                                <legend>Select Bank</legend>
+                                <select class="select">
+                                    <option disabled selected>Payment Method</option>
+                                    <option value="bkash">Bkash</option>
+                                    <option value="nogod">Nogod</option>
+                                    <option value="upai">Upai</option>
+                                </select>
+                                <fieldset class="fieldset">
+                                    <label class="label">Amount Number</label>
+                                    <input  id="amount" type="number" class="input"
+                                        placeholder="Amonunt namber" required />
+                                    <label class="label">Acount Namber</label>
+                                    <input value="01960515811" id="Acount-num" type="number" class="input"
+                                        placeholder="Acount Number" required />
+                                    <label class="label">PIN</label>
+                                    <input value="1234" id="pin" type="text" class="input" placeholder="Type your pin"
+                                        required />
+                                    <div><a class="link link-hover">Forgot password?</a></div>
+                                    <button id="add-money" class="btn btn-neutral bg-blue-700 border-none  mt-4">Add
+                                        Money</button>
+                                </fieldset>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <section id="cash-out">
+
+                <h1>Cash out</h1>
+               <div class="">
+                    <div class="hero-content flex-col lg:flex-row-reverse">
+                        <div class="card  w-full max-w-sm shrink-0 shadow-2xl">
+                            <form  class="card-body" id="form">
+                                <fieldset class="fieldset">
+                                    <label class="label">Amount Number</label>
+                                    <input  id="cash-amount" type="number" class="input"
+                                        placeholder="Amonunt namber" required />
+                                    <label class="label">Acount Namber</label>
+                                    <input value="01960515811" id="Acount-num" type="number" class="input"
+                                        placeholder="Acount Number" required />
+                                    <label class="label">PIN</label>
+                                    <input value="1234" id="cashout-pin" type="text" class="input" placeholder="Type your pin"
+                                        required />
+                                    <div><a class="link link-hover">Forgot password?</a></div>
+                                    <button id="cashout-btn" class="btn btn-neutral bg-blue-700 border-none  mt-4">Cash out</button>
+                                </fieldset>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+             
+            </section>
+    </section>
+
+    </header>
+    <script src="script/racap.js"></script>
+
+    <script src="script/toggle.js"></script>
+
+    <script src="script/cashout.js"></script>
+ <!-- <script src="script/addmoney.js"></script> -->
+</body>
+
+</html>
